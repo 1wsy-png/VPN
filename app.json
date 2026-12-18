@@ -1,0 +1,15 @@
+{
+  "name": "Aditya's VPN Rapid deployment",
+  "description": "Deploy Shadowsocks to your Server",
+  "env": {
+     "Password": {
+      "description": "The password of shadowsocks",
+      "value": "CHANGE_ME_USE_A_LONG_RANDOM_PASSWORD"
+    }, 
+     "Domain": {
+      "description": "Please enter the complete url of server where the app is deployed (Without schema like 'https://' etc))",
+      "value": "no"
+    }
+  },
+  "stack": "container"
+ }
